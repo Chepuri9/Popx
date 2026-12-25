@@ -3,6 +3,7 @@ const Button = ({ text, disabled }) => {
     <button className="primary-btn" disabled={disabled}>
       {text}
     </button>
+    // console.log("Button rendered")
   );
 };
 
